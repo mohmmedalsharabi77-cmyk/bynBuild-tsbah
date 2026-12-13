@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">مسبحة الاستغفار والأذكار</string>
+    <string name="notification_channel_name">تذكيرات الأذكار والاستغفار</string>
+    <string name="notification_channel_desc">إشعارات يومية للتذكير بأذكار الصباح والمساء والاستغفار</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "مسبحة الاستغفار والأذكار",
+  "description": "تطبيق إسلامي متكامل يجمع بين المسبحة الإلكترونية الذكية، أذكار الصباح والمساء والأدعية المأثورة، الإحصائيات والتذكيرات اليومية بدون إنترنت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
